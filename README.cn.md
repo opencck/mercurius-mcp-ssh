@@ -3,7 +3,7 @@
 # mercurius-mcp-ssh
 
 基于 [AMPHP](https://amphp.org) 和 `amphp/ssh`、通过 stdio 为单个 SSH 服务器提供服务的 MCP 服务器。它是
-[Mercurius](https://github.com/opencck/mercurius) 的 SSH 模块：每台服务器是 `.mcp.json` 中的一个条目，代理核心
+[Mercurius](https://github.com/opencck/mercurius) 用于 SSH 的预装 MCP：每台服务器是 `.mcp.json` 中的一个条目，代理核心
 围绕该服务器对每次调用进行分类、征询所有者并记录日志。
 
 ## 工具

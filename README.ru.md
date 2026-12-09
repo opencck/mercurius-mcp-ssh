@@ -2,8 +2,8 @@
 
 # mercurius-mcp-ssh
 
-MCP-сервер по stdio для одного сервера SSH на [AMPHP](https://amphp.org) и `amphp/ssh`. Это SSH-модуль
-[Меркурия](https://github.com/opencck/mercurius): каждый сервер — запись `.mcp.json`, а ядро агента классифицирует
+MCP-сервер по stdio для одного сервера SSH на [AMPHP](https://amphp.org) и `amphp/ssh`. Это предустановленный MCP
+[Меркурия] для SSH(https://github.com/opencck/mercurius): каждый сервер — запись `.mcp.json`, а ядро агента классифицирует
 каждый вызов, спрашивает владельца агента и ведёт журнал вокруг этого сервера.
 
 ## Инструменты
