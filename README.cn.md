@@ -3,8 +3,8 @@
 # mercurius-mcp-ssh
 
 基于 [AMPHP](https://amphp.org) 和 `amphp/ssh`、通过 stdio 为单个 SSH 服务器提供服务的 MCP 服务器。它是
-[Mercurius](https://github.com/opencck/mercurius) 用于 SSH 的预装 MCP：每台服务器是 `.mcp.json` 中的一个条目，代理核心
-围绕该服务器对每次调用进行分类、征询所有者并记录日志。
+[Mercurius](https://github.com/opencck/mercurius) 用于 SSH 的预装 MCP：每台服务器是 `.mcp.json` 中的一个条目，智能体内核
+围绕该服务器对每次调用进行分类、征询智能体所有者并记录日志。
 
 ## 工具
 
@@ -33,12 +33,12 @@ SSH_PASSWORD=… php bin/ssh-mcp --host=srv.example --user=deploy --port=22 --ho
 - 以 `sudo` 开头的单段命令会获得登录密码：由 `sudo -S` 从 stdin 读取，命令本身的 stdin 为 `/dev/null`。输出中的
   密码及其 base64 和 hex 形式会被替换为 `***`。
 - 没有 `--host` 时服务器照常启动并列出工具，每次调用会说明缺少什么：安装时就是这样试运行的。
-- 密钥只放在环境变量中，不放在参数里。
+- 机密只放在环境变量中，不放在参数里。
 
 ## 安装到 Mercurius
 
 `mercurius.mcp.json` 中是安装计划：`composer install --no-dev`，然后是条目 `php
-${INSTALL_DIR}/bin/ssh-mcp`。每台服务器是 `.mcp.json` 中的一个条目，带有自己的参数和密钥。
+${INSTALL_DIR}/bin/ssh-mcp`。每台服务器是 `.mcp.json` 中的一个条目，带有自己的参数和机密。
 
 ## 检查
 

@@ -4,7 +4,7 @@
 
 An MCP server over stdio for one SSH server, built on [AMPHP](https://amphp.org) and `amphp/ssh`. It is the preinstalled
 MCP of [Mercurius] for SSH(https://github.com/opencck/mercurius): each server is one entry of `.mcp.json`, and the agent's
-core classifies every call, asks the owner and keeps the journal around this server.
+core classifies every call, asks the agent owner and keeps the journal around this server.
 
 ## Tools
 

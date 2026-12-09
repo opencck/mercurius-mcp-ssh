@@ -3,7 +3,7 @@
 # mercurius-mcp-ssh
 
 MCP-сервер по stdio для одного сервера SSH на [AMPHP](https://amphp.org) и `amphp/ssh`. Это предустановленный MCP
-[Меркурия] для SSH(https://github.com/opencck/mercurius): каждый сервер — запись `.mcp.json`, а ядро агента классифицирует
+[Меркуриуса (Меркурия)] для SSH(https://github.com/opencck/mercurius): каждый сервер — запись `.mcp.json`, а ядро агента классифицирует
 каждый вызов, спрашивает владельца агента и ведёт журнал вокруг этого сервера.
 
 ## Инструменты
@@ -36,7 +36,7 @@ SSH_PASSWORD=… php bin/ssh-mcp --host=srv.example --user=deploy --port=22 --ho
   пробует установка.
 - Секреты — только в окружении, не в аргументах.
 
-## Установка в Меркурий
+## Установка в Меркуриус
 
 В `mercurius.mcp.json` — план установки: `composer install --no-dev`, затем запись `php
 ${INSTALL_DIR}/bin/ssh-mcp`. Каждый сервер — запись `.mcp.json` со своими аргументами и секретами.
